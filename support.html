@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support — Up North Lake Finder</title>
+  <meta name="description" content="Help, FAQs and contact information for Up North Lake Finder, the offline Minnesota fishing app." />
+  <style>
+    :root {
+      --navy: #0d2244;
+      --navy-deep: #00396f;
+      --gold: #f2b705;
+      --ink: #0d2244;
+      --muted: #5b6b82;
+      --paper: #ffffff;
+      --mist: #eef3fa;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.6;
+    }
+    header.nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 24px;
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+    .brand {
+      display: flex; align-items: center; gap: 12px;
+      font-weight: 800; color: var(--navy);
+      font-size: 1.05rem; text-decoration: none;
+    }
+    .brand img { width: 40px; height: 40px; border-radius: 9px; }
+    .nav-links a {
+      color: var(--navy); text-decoration: none; font-weight: 600;
+      margin-left: 22px; font-size: 0.95rem;
+    }
+
+    .hero {
+      background: radial-gradient(1000px 420px at 50% -20%, #123564 0%, var(--navy) 60%);
+      color: #fff; text-align: center; padding: 56px 24px 64px;
+    }
+    .hero h1 { font-size: 2.2rem; font-weight: 800; margin-bottom: 12px; }
+    .hero p { color: #cdd9ec; max-width: 52ch; margin: 0 auto; font-size: 1.1rem; }
+
+    .wrap { max-width: 680px; margin: 0 auto; padding: 56px 24px; }
+
+    .contact-card {
+      background: var(--mist);
+      border-radius: 18px;
+      padding: 32px;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .contact-card .label { color: var(--muted); font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 8px; }
+    .contact-card a.email {
+      display: inline-block;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--navy-deep);
+      text-decoration: none;
+    }
+    .contact-card a.email:hover { color: var(--gold); }
+    .note { color: var(--muted); font-size: 0.95rem; margin-top: 12px; }
+
+    h2 { font-size: 1.35rem; color: var(--navy); margin: 36px 0 4px; }
+    h3 { font-size: 1.05rem; color: var(--navy); margin: 24px 0 6px; }
+    p.body { color: var(--muted); margin-bottom: 10px; }
+    p.body a { color: var(--navy-deep); font-weight: 600; }
+
+    footer {
+      max-width: 1080px; margin: 0 auto;
+      padding: 32px 24px 48px;
+      display: flex; flex-wrap: wrap; gap: 16px;
+      justify-content: space-between; align-items: center;
+      color: var(--muted); font-size: 0.9rem;
+      border-top: 1px solid #e3eaf3;
+    }
+    footer .foot-links a { color: var(--navy); text-decoration: none; font-weight: 600; margin-left: 18px; }
+    footer .foot-links a:first-child { margin-left: 0; }
+
+    @media (max-width: 780px) { .nav-links { display: none; } .hero h1 { font-size: 1.8rem; } }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="/">
+      <img src="icon.png" alt="Up North Lake Finder icon" />
+      Up North Lake Finder
+    </a>
+    <nav class="nav-links">
+      <a href="/">Home</a>
+      <a href="/#features">Features</a>
+      <a href="/privacy">Privacy</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Support</h1>
+    <p>Questions, bug reports, feedback or feature requests — we'd like to hear from you.</p>
+  </section>
+
+  <div class="wrap">
+    <div class="contact-card">
+      <div class="label">Email</div>
+      <a class="email" href="mailto:hello@upnorthlakefinder.com">hello@upnorthlakefinder.com</a>
+      <p class="note">We do our best to respond within a few business days.</p>
+    </div>
+
+    <h2>Frequently asked</h2>
+
+    <h3>Why can't I find a specific lake?</h3>
+    <p class="body">
+      The app includes Minnesota lakes that have an official DNR fisheries survey on record. Lakes that
+      have never been surveyed aren't shown. Many lakes share a name, so the search results list the
+      county alongside each one to tell them apart.
+    </p>
+
+    <h3>Does the app work outside Minnesota?</h3>
+    <p class="body">
+      The dataset is Minnesota-only. You can open the app anywhere, but panning the map outside Minnesota
+      will tell you there's no coverage there rather than leaving you with an empty map.
+    </p>
+
+    <h3>What do the abundance levels mean?</h3>
+    <p class="body">
+      Abundance (Abundant, High, Moderate, Low, Present) reflects a species' catch rate relative to
+      similar Minnesota lakes, based on DNR survey data. "Abundant" means well above the typical lake for
+      that species — not a guaranteed day on the water.
+    </p>
+
+    <h3>Why does one species show different numbers for different nets?</h3>
+    <p class="body">
+      DNR crews sample with more than one gear type, and catch rates are only comparable within the same
+      gear — trap-net numbers can't be read against gill-net numbers. Walleye, for example, are caught far
+      more effectively in gill nets. Lake summaries show the standard gear for that species; the lake
+      detail screen shows every survey in full, with the gear labeled.
+    </p>
+
+    <h3>How does the app compare my catch to a state record?</h3>
+    <p class="body">
+      Personal bests are measured two ways: against what the DNR actually netted in that same lake, and
+      against the Minnesota state record for that species. Minnesota keeps separate catch-and-release
+      (length) and certified-weight records, and for several species an older pre-1980 weight record still
+      stands — the app compares against whichever mark is actually the one to beat. Records are a
+      point-in-time snapshot, so confirm with the DNR before claiming anything.
+    </p>
+
+    <h3>How current is the data?</h3>
+    <p class="body">
+      Survey, stocking, regulation and advisory data reflects what was available at the time of each app
+      update, and regulations and advisories are stamped in-app with the date they were captured. A survey
+      is a sample, not a census — lakes surveyed a long time ago are flagged, and you can always verify
+      against the official DNR page linked from each lake.
+    </p>
+
+    <h3>Is my catch log backed up?</h3>
+    <p class="body">
+      No. Favorites and catch log entries are stored only on your device, and deleting the app removes
+      them. Nothing is uploaded — see our <a href="/privacy">Privacy Policy</a>.
+    </p>
+
+    <h3>Found a data issue?</h3>
+    <p class="body">
+      Let us know which lake and what looks wrong and we'll take a look. Fish survey data comes from the
+      Minnesota DNR LakeFinder dataset, and consumption advisories from the Minnesota Department of Health;
+      both are linked from within the app so you can check the official source directly.
+    </p>
+  </div>
+
+  <footer>
+    <div>&copy; 2026 Up North Lake Finder</div>
+    <div class="foot-links">
+      <a href="/">Home</a>
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/support">Support</a>
+    </div>
+  </footer>
+</body>
+</html>
