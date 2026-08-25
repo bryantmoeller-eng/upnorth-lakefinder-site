@@ -10,6 +10,7 @@
       --navy: #00213d;
       --navy-deep: #2e587b;
       --gold: #eeb909;
+      --gold-light: #f5c94a;
       --ink: #083861;
       --muted: #5d7a92;
       --paper: #ffffff;
@@ -40,6 +41,16 @@
       color: var(--navy); text-decoration: none; font-weight: 600;
       margin-left: 22px; font-size: 0.95rem;
     }
+    .nav-links a:hover { color: var(--navy-deep); }
+    /* The one nav item that is an action rather than a destination. */
+    .nav-cta {
+      background: var(--gold);
+      color: var(--navy) !important;
+      padding: 7px 16px;
+      border-radius: 999px;
+      font-weight: 800;
+    }
+    .nav-cta:hover { background: var(--gold-light); }
 
     .hero {
       background: radial-gradient(1000px 420px at 50% -20%, #083861 0%, var(--navy) 60%);
@@ -97,6 +108,7 @@
       <a href="/">Home</a>
       <a href="/#features">Features</a>
       <a href="/privacy">Privacy</a>
+      <a class="nav-cta" href="https://apps.apple.com/us/app/up-north-lake-finder/id6788938283">App Store</a>
     </nav>
   </header>
 
